@@ -28,4 +28,4 @@
    - Termina la ejecución del código.
 
 ### Diagrama de conexiones empleado.
-
+![diagrama](https://raw.githubusercontent.com/Fernando74lr/Examen-2-Practico-Parte-1/main/diagrama.jpg)
