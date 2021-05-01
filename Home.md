@@ -1,6 +1,6 @@
 # Arquitectura de Computadoras.
 ## Examen Práctico 2.
-### Link al video demostrativo: (AQUÍ VA EL LINK, WE)
+### Link al video demostrativo: https://youtu.be/Ug2A2AJsrRk 
 ### Este es un programa hecho en Python y ejecutado en una Raspberry Pi que permite realizar las siguientes tareas:
 
 ### 1.- Escritura y lectura de datos.
